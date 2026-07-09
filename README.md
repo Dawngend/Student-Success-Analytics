@@ -1,3 +1,4 @@
+
 # 🎓 Student Performance & Retention Predictor
 
 **Author:** Dawn Andrei Pamesa  
@@ -13,7 +14,8 @@ Universities generate massive amounts of data, but identifying students who need
 * **Data Visualization:** Matplotlib, Seaborn, Tableau
 
 ## 📊 Key Insight: Top Predictors of Student Graduation
-![Bar chart showing GPA and Attendance Rate as the top predictors of student graduation](key_insight_chart.jpg)
+<img width="1042" height="592" alt="key_insight_chart" src="https://github.com/user-attachments/assets/2b12efe2-cada-402a-b8eb-b4a5106e1c14" />
+
 
 *Our Random Forest predictive model revealed that a student's **GPA** and **Attendance Rate** are by far the strongest drivers of graduation. Interestingly, foundational habits like consistent attendance carry significantly more weight than isolated test scores (`final_exam_score`) or a student's current `year_level`, proving that daily engagement is the most critical factor in academic success.*
 
