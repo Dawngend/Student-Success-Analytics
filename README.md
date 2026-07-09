@@ -4,7 +4,7 @@
 **Institution:** FEU Institute of Technology  
 
 ## 📌 Project Overview
-Universities generate massive amounts of data, but identifying students who need academic intervention is often done too late. This project analyzes academic scores, attendance records, and study habits to predict student retention rates and identify at-risk students *before* the midterm period.
+Universities generate massive amounts of data, but identifying students who need academic intervention is often done too late. This project analyzes academic scores, attendance records, and study habits to predict student retention rates and identify at-risk students *before* they fall behind.
 
 ## 🛠️ Tech Stack
 * **Language:** Python 3.9
@@ -12,11 +12,12 @@ Universities generate massive amounts of data, but identifying students who need
 * **Machine Learning:** Scikit-Learn (Random Forest Classifier)
 * **Data Visualization:** Matplotlib, Seaborn, Tableau
 
-## 📊 Key Insight: Study Hours vs. Final GPA
-> *(Insert your chart here using: `![Alt Text](link_to_image.png)`)*
-*Students who maintained at least an 85% attendance rate and logged >10 hours of directed study per week showed a 40% higher probability of graduating on time.*
+## 📊 Key Insight: Top Predictors of Student Graduation
+![Bar chart showing GPA and Attendance Rate as the top predictors of student graduation](key_insight_chart.jpg)
+
+*Our Random Forest predictive model revealed that a student's **GPA** and **Attendance Rate** are by far the strongest drivers of graduation. Interestingly, foundational habits like consistent attendance carry significantly more weight than isolated test scores (`final_exam_score`) or a student's current `year_level`, proving that daily engagement is the most critical factor in academic success.*
 
 ## 🚀 How to Run the Project
 1. Clone this repository: `git clone https://github.com/yourusername/student-success-analytics.git`
 2. Install the required packages: `pip install -r requirements.txt`
-3. Run the Jupyter Notebook located in the `/notebooks` folder.
+3. Run the Jupyter Notebook located in the `/notebooks` folder to view the full Exploratory Data Analysis (EDA) and model training process.
