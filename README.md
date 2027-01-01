@@ -14,7 +14,7 @@ The notebook also decides who graduates, using this formula:
 
 So GPA and attendance come out on top because the formula uses them. The model found the rule that made the data. This says nothing about what helps real students graduate.
 
-What the project does show is the workflow: dropping the name columns, filling 45 missing GPA values with the median of each major, plotting, splitting train and test, and reading feature importances. The model is right for 97.5% of the 200 test students, which is expected when the answer comes from a formula.
+What the project does show is the workflow: dropping the name columns, filling 45 missing GPA values with the median of each major, plotting, splitting train and test, and reading feature importances. The model is right for 97.5% of the 200 test students. That is expected when the answer comes from a formula, and 735 of the 1,000 students graduate, so always guessing "yes" would already be right about 73.5% of the time.
 
 ## How to Run
 
